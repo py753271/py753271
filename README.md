@@ -1,121 +1,33 @@
-<div align="center">
-
 # Pradeep Yadav
 
-Full Stack Developer • Python Developer • Backend Engineer
+B.Tech Computer Science graduate (2026).
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Inter\&weight=500\&size=20\&duration=3500\&pause=1000\&center=true\&vCenter=true\&width=600\&lines=Full+Stack+Developer;Backend+Engineer;Python+Developer;Building+Scalable+Web+Applications)](https://git.io/typing-svg)
+I have four months of web development internship experience at UptoSkills, where I worked on login and authentication and tested APIs using Postman.
 
-</div>
+Currently focused on building AI automation workflows and AI agents using n8n and API integrations.
 
----
+## Tech & Tools
 
-## About
+**Automation:** n8n, AI Agents, Workflow Automation
 
-I am a Full Stack Developer with a strong focus on backend development, API design, authentication systems, and database-driven applications.
+**Languages:** JavaScript, Python
 
-My primary interest lies in building scalable web applications, designing maintainable backend architectures, and continuously improving my software engineering skills.
+**APIs & Integration:** REST APIs, HTTP, Webhooks, JSON, XML, Authentication
 
----
+**AI Models & APIs:** Google Gemini, OpenAI API, Groq
 
-## Tech Stack
+**Tools:** Gmail, Airtable, Slack, Lovable, Postman, Git, GitHub
 
-### Languages
+## Projects
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,javascript" />
-</p>
+**AI Email Automation**
 
-### Frontend
+Built an n8n workflow that analyses incoming emails, classifies them based on defined rules and stores them in Airtable. An AI agent drafts context-aware replies for unread emails, identifies project collaboration requests and sends draft replies to an admin through Slack for review.
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,bootstrap,tailwind" />
-</p>
+**LMS Backend**
 
-### Backend
+Worked on login and authentication and tested APIs using Postman as part of my UptoSkills internship project.
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
+[GitHub](https://github.com/py753271)
 
-### Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=postgresql" />
-<img src="https://cdn.simpleicons.org/prisma" width="48" height="48" />
-</p>
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-</p>
-
----
-
-## Technical Skills
-
-### Python
-
-* Object-Oriented Programming
-* Exception Handling
-* Modules and Packages
-* Iterators and Generators
-* Decorators
-* File Handling
-
-### Data Structures & Algorithms
-
-* Arrays
-* Strings
-* Linked Lists
-* Stacks
-* Queues
-* Recursion
-
-
-### Backend Development
-
-* REST API Development
-* Authentication & Authorization
-* OAuth 2.0
-* Validation
-* Middleware
-* Error Handling
-* Database Integration
-
-### Database
-
-* PostgreSQL
-* SQL
-* Prisma ORM
-
----
-
-## Current Focus
-
-* Backend Engineering
-* Full Stack Development
-* API Architecture
-* PostgreSQL
-* System Design
-* Cloud Fundamentals
-
----
-
-## GitHub Statistics
-
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=py753271&show_icons=true&hide_border=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=py753271&layout=compact&hide_border=true" />
-</p>
-
----
-
-## Connect
-
-<p>
-<a href="https://github.com/py753271">GitHub</a> •
-<a href="https://linkedin.com/in/pradeep-yadav-059b11265/">LinkedIn</a> •
-<a href="mailto:py753271@gmail.com">Email</a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/pradeep-yadav-059b11265/)
