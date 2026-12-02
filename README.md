@@ -18,7 +18,7 @@ Currently focused on building AI automation workflows and AI agents using n8n an
 
 **AI Models & APIs:** Google Gemini, OpenAI API, Groq
 
-**Tools:** Gmail, Airtable, Slack, Lovable, Postman, Git, GitHub
+**Tools:** Gmail, Airtable, Slack,  Postman, Git, GitHub
 
 ## Projects
 
