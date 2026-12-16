@@ -12,7 +12,7 @@ Currently focused on building AI automation workflows and AI agents using n8n an
 
 **Languages:** JavaScript, Python
 
-**Supporting Backend:** Node.js, Express.js, MySQL
+**Backend:** Node.js, Express.js, MySQL
 
 **APIs & Integration:** REST APIs, HTTP, Webhooks, JSON, XML, Authentication
 
