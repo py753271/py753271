@@ -30,6 +30,10 @@ Built an n8n workflow that analyses incoming emails, classifies them based on de
 
 Worked on login and authentication and tested APIs using Postman as part of my UptoSkills internship project.
 
+**[Trade Journey Trading Journal](https://github.com/py753271/trade-journey-trading-journal)**
+
+Open-source trade journal for logging and reviewing trades. [Web app](https://trade-journey-trading-journal-web.vercel.app)
+
 [GitHub](https://github.com/py753271)
 
 [LinkedIn](https://www.linkedin.com/in/pradeep-yadav-059b11265/)
