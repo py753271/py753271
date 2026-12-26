@@ -26,7 +26,7 @@ Currently focused on building AI automation workflows and AI agents using n8n an
 
 Built an n8n workflow that analyses incoming emails, classifies them based on defined rules and stores them in Airtable. An AI agent drafts context-aware replies for unread emails, identifies project collaboration requests and sends draft replies to an admin through Slack for review.
 
-**LMS Backend**
+**[LMS Backend](https://github.com/py753271/lms-backend)**
 
 Worked on login and authentication and tested APIs using Postman as part of my UptoSkills internship project.
 
