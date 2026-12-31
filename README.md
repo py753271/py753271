@@ -30,7 +30,7 @@ I'm currently looking for junior AI automation and backend integration roles whe
 
 **AI Email Automation**
 
-Built an n8n workflow that analyses incoming emails, classifies them based on defined rules and stores them in Airtable. An AI agent drafts context-aware replies for unread emails, identifies project collaboration requests and sends draft replies to an admin through Slack for review.
+Built an n8n workflow that classifies unread business emails, records relevant threads in Google Sheets, and sends them to the owner through Slack. A separate AI agent drafts replies for selected emails; Gmail sends a reply only after the owner's final approval.
 
 **Customer Feedback Automation**
 
