@@ -28,13 +28,13 @@ I'm currently looking for junior AI automation and backend integration roles whe
 
 ## Projects
 
-**AI Email Automation**
+**[AI Email Automation](https://github.com/py753271/ai-email-automation)**
 
 Built an n8n workflow that classifies unread business emails, records relevant threads in Google Sheets, and sends them to the owner through Slack. A separate AI agent drafts replies for selected emails; Gmail sends a reply only after the owner's final approval.
 
-**Customer Feedback Automation**
+**[Customer Feedback Automation](https://github.com/py753271/customer-feedback-automation)**
 
-A form-triggered n8n workflow that classifies feedback as complaints, compliments or suggestions, sends tailored responses through Gmail, and routes complaints to a Slack team channel for review and escalation.
+A form-triggered n8n workflow that records submissions in Google Sheets and uses AI to identify complaints, compliments and feature suggestions, including mixed-category feedback. It sends one personalized acknowledgment through Gmail and routes each relevant category to its respective Slack channel: support, the owner or developers.
 
 **[LMS Backend](https://github.com/py753271/lms-backend)**
 
